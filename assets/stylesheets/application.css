@@ -7483,7 +7483,7 @@ article p, article [bke-role="paragraph"] {
 article img {
   max-width: 100%;
   height: auto;
-  display: block;
+  display: inline-block;
   margin-bottom: 30px;
   overflow: hidden;
 }
@@ -7816,6 +7816,7 @@ article ul li::marker {
   border: none;
   background: none;
   font-family: inherit;
+  text-align: left;
   transition: color .2s ease;
 }
 .article-toc-page .page-wrapper .page-main .page-main-container .page-main-wrapper aside .toc-list .toc-item .toc-sublist .toc-subitem .toc-link:hover {
