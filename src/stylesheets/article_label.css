@@ -85,7 +85,7 @@ article [bke-role="paragraph"] {
 article img {
     max-width: 100%;
     height: auto;
-    display: block;
+    display: inline-block;
     margin-bottom: 30px;
     overflow: hidden;
 }

@@ -194,6 +194,7 @@
     border: none;
     background: none;
     font-family: inherit;
+    text-align: left;
     transition: color .2s ease
 }
 
